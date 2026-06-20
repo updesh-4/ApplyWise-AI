@@ -1,0 +1,24 @@
+# Secrets
+.env
+*.env
+!*.env.example
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Logs
+*.log
+server.log
+server.err.log
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+.claude/
